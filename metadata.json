@@ -1,0 +1,5 @@
+{
+  "name": "Legal Document Analyzer",
+  "description": "An intelligent web application that uses Gemini to analyze uploaded legal documents, extracting key entities like plaintiffs, defendants, suit numbers, document indexes for quick review and agreements involved.",
+  "requestFramePermissions": []
+}
